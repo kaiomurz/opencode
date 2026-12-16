@@ -1,0 +1,27 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "instructions": [
+    "~/.config/opencode/guidelines/*.md"
+  ],
+  "provider": {
+    "openrouter": {
+      "options": {
+        "apiKey": "{env:OPENROUTER_KEY}"
+      }
+    }
+  },
+  "mcp": {
+    "servers": {
+      "github": {
+        "type": "remote",
+        "url": "https://api.githubcopilot.com/mcp/",
+        "oauth": false,
+        "protocol": "legacy",
+        "headers": {
+          "Authorization": "Bearer {env:GITHUB_MCP_TOKEN}",
+          "X-MCP-Toolsets": "context,repos,issues,pull_requests,users"
+        }
+      }
+    }
+  }
+}

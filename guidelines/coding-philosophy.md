@@ -1,0 +1,21 @@
+## Coding Philosophy
+
+- Implement only the requested functionality.
+- Do not add features that were not explicitly requested.
+- Do not anticipate future requirements.
+- Do not introduce abstractions, layers, interfaces, base classes, factory patterns, dependency injection, configuration systems, feature flags, or extensibility mechanisms unless they are required by the current task.
+- Prefer:
+	- Reuse existing code.
+	- Extend existing code.
+	- Add a small helper function.
+	- Add a new module.
+	- Only introduce new architectural layers when explicitly requested.
+- If multiple solutions are possible, choose the solution with:
+	- Fewer files
+	- Fewer abstractions
+	- Less code
+	- Lower cognitive complexity
+- Avoid speculative generalisation and future-proofing. Future requirements do not exist unless explicitly stated.
+- When modifying existing code, preserve the existing style and structure.
+- Do not perform opportunistic refactoring.
+- Do not rewrite working code unless the task explicitly requests refactoring.

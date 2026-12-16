@@ -1,0 +1,7 @@
+# Local secrets and private service configuration
+service.json
+github_token
+*.bak.*
+
+# OS files
+.DS_Store
