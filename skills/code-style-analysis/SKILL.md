@@ -1,5 +1,5 @@
 ---
-name: Code Style Analysis
+name: code-style-analysis
 description: Assess algorithmic efficiency, readability, and canonical style of code files
 ---
 

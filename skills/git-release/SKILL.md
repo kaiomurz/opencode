@@ -1,5 +1,5 @@
 ---
-name: Git Release
+name: git-release
 description: Prepare release notes, version bumps, and GitHub releases
 ---
 
