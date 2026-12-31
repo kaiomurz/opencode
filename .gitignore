@@ -5,3 +5,5 @@ github_token
 
 # OS files
 .DS_Store
+
+.vscode/settings.json
