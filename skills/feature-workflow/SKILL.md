@@ -43,6 +43,8 @@ Per-feature files live in the target project:
 
 Templates show structure and placeholders. Never copy placeholder text into a real feature. Record `not yet recorded` or `none` when a value is not known. Do not create artifacts before their stage produces content that belongs in them.
 
+When the target repository contains `.engineering/project/workflow.md`, a project workflow owns the approved project documents under `.engineering/project/`. Read them as described in the Project ticket awareness section, and never write project state into the global OpenCode configuration directory.
+
 ## Stage and status vocabulary
 
 Use these exact stage keys and order:
@@ -116,6 +118,21 @@ For `/feature <arguments>`, list existing features by reading `.engineering/chan
 
 For `/feature-resume <arguments>`, resolve an existing feature only by ID (case-insensitive exact match). If the argument is missing, unknown or ambiguous, list existing feature IDs with short descriptions and stop. Never create a new feature from the resume command.
 
+## Project ticket awareness
+
+This section applies only when the target repository contains `.engineering/project/workflow.md`. Apply it together with the rules above. When no project workflow exists, the workflow stays standalone and none of these steps are required.
+
+1. Read `.engineering/project/workflow.md` and the approved project documents it names: `brief.md`, `product.md`, `architecture.md`, `roadmap.md`, and `backlog.md` when tracking is local.
+2. Resolve the ticket reference supplied with `/feature`:
+   - A GitHub reference such as `#14` resolves through GitHub Issues.
+   - A local reference such as `local T01` resolves to a ticket in `.engineering/project/backlog.md`.
+   - When no reference is supplied, use the selected ticket recorded in the project control document.
+   - If the reference cannot be resolved, report it and stop. Never guess a ticket.
+3. Record the resolved ticket reference in the feature control document. Add a `Ticket reference:` line to its control metadata when the template does not carry one.
+4. Accept an optional explicit short feature ID. Use it in place of the derived ID, and keep the directory, the branch and the control document consistent. When it is absent, derive the ID by the rules above.
+5. Never change an approved project decision silently. If the ticket or the implementation conflicts with an approved project document, raise the conflict for discussion in the project workflow before changing any project scope or record.
+6. Post the delivery evidence back to the ticket during the PR handoff, and never close the ticket. Closing stays with the project workflow.
+
 ## New feature initialisation
 
 Follow this procedure for `/feature` when no existing feature matches:
@@ -125,6 +142,8 @@ Follow this procedure for `/feature` when no existing feature matches:
 3. Derive the feature ID and create `.engineering/changes/<feature-id>/workflow.md` from `feature-workflow-templates/workflow.md`.
 4. Fill in the concrete resume command at the top as `/feature-resume <feature-id>`, plus the metadata, repository and branch fields, the stage checklist and stage details. Set the `requirements` stage to `in_progress`, all later stages to `pending`, `Current stage` to `requirements`, and `Overall status` to `in_progress`. Keep next action pointing to requirements work.
 5. Load the `requirements` skill and begin the requirements stage. Do not load or begin later stage skills.
+
+When `.engineering/project/workflow.md` exists in the target repository, also resolve the ticket reference and record it in the feature control document during step 4, following the Project ticket awareness section.
 
 If the argument unambiguously identifies an existing feature, run the Resume feature procedure instead. If ambiguous, ask which feature is meant and do not create a duplicate.
 

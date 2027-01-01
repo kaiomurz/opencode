@@ -52,6 +52,15 @@ When operating as stage 7 of the feature workflow:
    - Update `workflow.md` handoff summary.
    - Follow the Post-workflow closeout section below. Do not run CI/CD or deployment as a follow-up.
 
+### Project ticket handoff
+
+Apply this subsection when the target repository contains `.engineering/project/workflow.md` and the feature control document records a ticket reference. Skip it otherwise.
+
+- Post the implementation evidence to the ticket: a short summary, the verification and evaluation outcomes from `results.md`, and the known limitations. For a GitHub ticket, post through GitHub Issues. For a local ticket such as `local T01`, update the ticket record in `.engineering/project/backlog.md`.
+- Link the pull request on the ticket. Creating or pushing the pull request still needs explicit user authorisation.
+- Do not close the ticket. Closing stays with the project workflow, and this stage states that it does not close the ticket.
+- Respect the recorded tracking choice, the remote permissions and the single authoritative backlog. Never keep a second record of the ticket.
+
 ## Post-workflow closeout
 
 This section applies only in feature-workflow mode. After stage 7 is completed in either path (handoff prepared or explicitly skipped), offer to remove the per-feature workflow artifacts:
