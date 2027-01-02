@@ -158,9 +158,9 @@ Follow this procedure for `/project-modify`.
 ## Idea rules
 
 - Record an idea only after discussing it and obtaining agreement. This includes suggestions from the agent.
-- `ideas.md` is a simple numbered list of ideas, one per line: `- I1 <idea text>`.
-- Use `/backlog <idea-id>` to move an idea to the backlog; it creates the ticket and removes the idea line from `ideas.md`.
-- When an idea is rejected, remove the idea line from `ideas.md`.
+- `ideas.md` is a table with `ID` and `Description` columns: `| I1 | <idea text> |`.
+- Use `/backlog <idea-id>` to move an idea to the backlog; it creates the ticket and removes the idea row from `ideas.md`.
+- When an idea is rejected, remove the idea row from `ideas.md`.
 - Review the ideas after each ticket, before milestone planning, during an architecture revision and on request. Review all ideas at milestone boundaries.
 - Discussing an idea never changes approved scope and never interrupts active delivery.
 

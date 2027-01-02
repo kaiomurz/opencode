@@ -1,3 +1,5 @@
 # Ideas: {{project-id}}
 
-- I1 {{idea text}}
+| ID | Description |
+| --- | --- |
+| I1 | {{idea text}} |

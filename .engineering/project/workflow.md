@@ -180,3 +180,4 @@ Record only actual explicit human decisions. File creation, agent assertions and
 - 2027-01-02 — Direction simplified to a simple cloneable OpenCode configuration repository; earlier distribution, configuration merge and multi-product ideas are rejected.
 - 2027-01-02 — Ideas file simplified to a numbered list; rejected ideas and ideas moved to the backlog are removed from `ideas.md`.
 - 2027-01-02 — Backlog simplified to Ticket, Description, References and Depends on columns; `/backlog` moves an idea into the backlog.
+- 2027-01-02 — Ideas file changed from a bullet list to an ID and Description table.
