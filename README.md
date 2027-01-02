@@ -2,18 +2,18 @@
 
 A personal collection of skills, commands, guidelines and workflow templates. Point an agent at this repository and ask it to add the resources you want to your existing setup. Use the sample prompts for [OpenCode](#using-with-opencode) or [another agent harness](#using-with-another-agent-harness).
 
-## Repository contents
+## Commands
 
-| Path | Purpose |
+| Command | Description |
 | --- | --- |
-| `skills/` | OpenCode skills for feature and project workflows, evaluation, verification, implementation, release and style analysis |
-| `commands/` | Slash commands such as `/feature`, `/project`, `/project-resume`, `/review` and their resume/modify variants |
-| `guidelines/` | Engineering guidelines loaded through the `instructions` glob in `opencode.json` |
-| `feature-workflow-templates/` | Templates for feature workflow artifacts |
-| `project-workflow-templates/` | Templates for project workflow artifacts |
-| `AGENTS.md` | Global instructions for OpenCode sessions |
-| `opencode.json` | The maintainer's OpenCode configuration; leave it out of imports |
-| `.engineering/project/` | Project workflow control and defining documents for this repository |
+| `/project <request>` | Start or resume a document-driven project workflow. |
+| `/project-resume <project-id>` | Resume the next permitted stage of an existing project workflow. |
+| `/project-modify <change>` | Assess and apply an approved change to an existing project workflow. |
+| `/idea <idea>` | Add an idea to the current project's `ideas.md`. |
+| `/backlog <idea-id>` | Move an idea from `ideas.md` into the project backlog. |
+| `/feature <request>` | Start or resume a document-driven feature workflow. |
+| `/feature-resume <feature-id>` | Resume the next permitted stage of an existing feature workflow. |
+| `/review <target>` | Review code for correctness, bugs and missing tests. |
 
 ## Using with OpenCode
 

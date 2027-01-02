@@ -1,6 +1,6 @@
 ---
 name: project-reassessment
-description: Review what changed and the outstanding ideas on the four triggers, recommend amendments to the project documents, tickets or evaluations, and fold the milestone completion gate when the two coincide. Use during the project-reassessment stage of the project workflow.
+description: Review what changed and the ideas on the four triggers, recommend amendments to the project documents, tickets or evaluations, and fold the milestone completion gate when the two coincide. Use during the project-reassessment stage of the project workflow.
 ---
 
 # Project Reassessment
@@ -9,13 +9,13 @@ Use this skill for the `project-reassessment` stage of the project workflow.
 
 ## Inputs
 
-- The current project documents and the recorded ideas in `.engineering/project/ideas.md`
+- The current project documents and the ideas in `.engineering/project/ideas.md`
 - Recent ticket and evaluation evidence, including `.engineering/project/evaluations/<milestone>.md`
 - The control document `.engineering/project/workflow.md`
 
 ## Procedure
 
-1. Review the relevant ideas on the four triggers: after a ticket, before milestone planning, on an architecture revision and on request. Review all outstanding ideas at milestone boundaries.
+1. Review the ideas on the four triggers: after a ticket, before milestone planning, on an architecture revision and on request. Review all ideas at milestone boundaries.
 2. Recommend amendments only where the evidence justifies them. Explain the evidence, benefits, costs and consequences, and state explicitly that retaining the current approach is valid.
 3. Assess the impact of every proposed amendment across the project documents, the tickets and the evaluations, and name the affected records before applying anything.
 4. When the milestone completion gate coincides with this stage, name the milestone explicitly and fold its gate here. Do not run the milestone review separately in that case.

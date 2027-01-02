@@ -91,7 +91,7 @@ Use only the statuses `pending`, `in_progress`, `awaiting_approval`, `approved`,
 - Status: {{pending | in_progress | awaiting_approval | approved | failed | blocked}}
 - Required inputs: approved `roadmap.md`; approved `product.md`; approved `architecture.md`; the recorded tracking choice; this workflow
 - Expected output: approved, ordered tickets for the immediate milestone, in GitHub Issues or in `backlog.md` when tracking locally
-- Completion criteria: every ready ticket has a purpose, bounded scope, exclusions, measurable acceptance criteria, a verification method, references and satisfied dependencies
+- Completion criteria: every ticket has a clear description, plus references and dependencies when they exist
 - Gate: explicit human approval of the ordered tickets; this is the point where a remote repository is authorised, after a check for existing issues
 
 ### 6. ticket-selection

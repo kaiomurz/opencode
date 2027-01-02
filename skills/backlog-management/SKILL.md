@@ -18,7 +18,7 @@ Use this skill for the `backlog-management` stage of the project workflow.
 1. Confirm the tracking choice: GitHub, local, or decided later. Record `decided later` until it is decided, and revisit a deferred choice before creating the backlog.
 2. Maintain one authoritative backlog. Use GitHub Issues and milestones when tracking is GitHub, and `backlog.md` when tracking is local. Never keep a second backlog. Changing trackers requires an explicitly approved migration, and an outage never authorises a second backlog.
 3. Request authorisation for a remote repository at backlog time, the first point where a remote is needed. Check for existing issues before publishing approved tickets, verify remote changes and avoid duplicates on retries.
-4. Make every ready ticket carry a clear purpose, bounded scope, exclusions, measurable acceptance criteria, a verification method, references and satisfied dependencies. Keep it small enough to implement and review independently.
+4. Give every ticket a clear description. Add references or dependencies when they exist; otherwise write `none`. Keep each ticket small enough to implement and review independently.
 5. Prefer tickets that deliver a working, demonstrable improvement across the necessary parts of the application. Give technical investigations and infrastructure work explicit outcomes too.
 6. Use the `T01` identifier form for local tickets, and reference one from a feature request as `local T01`. GitHub issues keep their own numbers.
 7. Order the tickets for the immediate milestone. Leave the next milestone as an outline.

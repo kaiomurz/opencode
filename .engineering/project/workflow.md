@@ -91,7 +91,7 @@ Use only the statuses `pending`, `in_progress`, `awaiting_approval`, `approved`,
 - Status: pending
 - Required inputs: approved `roadmap.md`; approved `product.md`; approved `architecture.md`; the recorded tracking choice; this workflow
 - Expected output: approved, ordered tickets for the immediate milestone, in GitHub Issues or in `backlog.md` when tracking locally
-- Completion criteria: every ready ticket has a purpose, bounded scope, exclusions, measurable acceptance criteria, a verification method, references and satisfied dependencies
+- Completion criteria: every ticket has a clear description, plus references and dependencies when they exist
 - Gate: explicit human approval of the ordered tickets; this is the point where a remote repository is authorised, after a check for existing issues
 
 ### 6. ticket-selection
@@ -151,7 +151,7 @@ Record only actual explicit human decisions. File creation, agent assertions and
 
 - License choice: No license chosen yet; MIT is a candidate.
 - Repository cleanup: authorisation for history purge and force-push with lease, and rotation of the API key that may exist in old commits.
-- Deferred decisions recorded in `architecture.md` and deferred ideas in `ideas.md`.
+- Deferred decisions recorded in `architecture.md`; ideas recorded in `ideas.md`.
 
 ## Evidence links
 
@@ -169,7 +169,7 @@ Record only actual explicit human decisions. File creation, agent assertions and
 - Current task: Project workflow documents were drafted from existing repository work (skills, commands, templates and Git history). No stage gate has been approved.
 - Next concrete action: Review and approve or revise `brief.md`, then set `project-discovery` to `approved` and advance `Current stage` to `product-definition`.
 - Blockers: none
-- Handoff summary: The repository existed before the project workflow was introduced. Draft artifacts exist for the defining stages ahead of their gates and must be reviewed against the real repository content; none are approved. Tracking is local. The repository is a simple OpenCode configuration repo cloned as `~/.config/opencode`; rejected distribution ideas are recorded in `ideas.md`.
+- Handoff summary: The repository existed before the project workflow was introduced. Draft artifacts exist for the defining stages ahead of their gates and must be reviewed against the real repository content; none are approved. Tracking is local. The repository is a simple OpenCode configuration repo cloned as `~/.config/opencode`.
 
 ## Decision log
 
@@ -177,4 +177,6 @@ Record only actual explicit human decisions. File creation, agent assertions and
 - 2026-12-29 — Feature workflow, skills and templates added.
 - 2027-01-01 — Project workflow skill, commands and templates added.
 - 2027-01-02 — Project workflow introduced retroactively for the existing repository; defining artifacts drafted from existing repository work. No approvals inferred.
-- 2027-01-02 — Direction simplified to a simple cloneable OpenCode configuration repository; earlier distribution, configuration merge and multi-product ideas are rejected in `ideas.md`.
+- 2027-01-02 — Direction simplified to a simple cloneable OpenCode configuration repository; earlier distribution, configuration merge and multi-product ideas are rejected.
+- 2027-01-02 — Ideas file simplified to a numbered list; rejected ideas and ideas moved to the backlog are removed from `ideas.md`.
+- 2027-01-02 — Backlog simplified to Ticket, Description, References and Depends on columns; `/backlog` moves an idea into the backlog.

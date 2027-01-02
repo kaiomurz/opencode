@@ -40,7 +40,7 @@ Project artifacts live in the target project:
 ├── product.md         # product-definition
 ├── architecture.md    # technical-direction; also holds the significant decisions and their rationale
 ├── roadmap.md         # project-roadmap; owns milestone intent
-├── ideas.md           # recorded ideas
+├── ideas.md           # ideas list
 ├── backlog.md         # only while tracking locally
 ├── decisions/         # available location, used only when a stage has content for it
 └── evaluations/       # <milestone>.md, created when evidence exists
@@ -158,9 +158,10 @@ Follow this procedure for `/project-modify`.
 ## Idea rules
 
 - Record an idea only after discussing it and obtaining agreement. This includes suggestions from the agent.
-- Each recorded idea carries its origin, status, a short rationale and any trigger for reconsideration.
-- An accepted idea is promoted to the product or architecture documents and the roadmap, or, when it is small and within approved objectives, directly to the backlog. Link the original idea to the resulting records. An agreed roadmap item can return to the ideas list when its justification weakens.
-- Review the relevant ideas after each ticket, before milestone planning, during an architecture revision and on request. Review all outstanding ideas at milestone boundaries.
+- `ideas.md` is a simple numbered list of ideas, one per line: `- I1 <idea text>`.
+- Use `/backlog <idea-id>` to move an idea to the backlog; it creates the ticket and removes the idea line from `ideas.md`.
+- When an idea is rejected, remove the idea line from `ideas.md`.
+- Review the ideas after each ticket, before milestone planning, during an architecture revision and on request. Review all ideas at milestone boundaries.
 - Discussing an idea never changes approved scope and never interrupts active delivery.
 
 ## Evaluation and milestone rules

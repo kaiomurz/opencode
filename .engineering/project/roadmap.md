@@ -27,7 +27,7 @@ Milestone intent lives here. The control document holds only the current milesto
 | Current milestone | M1: fully specified cleanup tickets in `backlog.md` |
 | Next milestone | none planned |
 | Later milestones | none planned |
-| Speculative work | Rejected distribution ideas are held in `ideas.md` and are not planned |
+| Speculative work | None planned; unscheduled ideas are listed in `ideas.md` |
 
 ## Change notes
 
