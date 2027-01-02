@@ -6,7 +6,7 @@ A personal collection of skills, commands, guidelines and workflow templates. Po
 
 | Command | Description |
 | --- | --- |
-| `/project <request>` | Start or resume a document-driven project workflow. |
+| `/project <request>` | Start a document-driven project workflow, or adopt an existing project into one. |
 | `/project-resume <project-id>` | Resume the next permitted stage of an existing project workflow. |
 | `/project-modify <change>` | Assess and apply an approved change to an existing project workflow. |
 | `/idea <idea>` | Add an idea to the current project's `ideas.md`. |
